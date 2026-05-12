@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Hongbin Zhang academic monogram</title>
+  <desc id="desc">Clean HZ academic monogram in navy on a warm white background</desc>
+  <rect width="128" height="128" rx="24" fill="#fbfbfa"/>
+  <rect x="7" y="7" width="114" height="114" rx="20" fill="none" stroke="#2455a6" stroke-width="6"/>
+  <path d="M34 35v58M34 64h28M62 35v58" fill="none" stroke="#1f2933" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 36h28L76 92h31" fill="none" stroke="#2455a6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

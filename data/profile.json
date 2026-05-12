@@ -1,0 +1,31 @@
+{
+  "name": "Hongbin Zhang",
+  "nameZh": "张鸿斌",
+  "preferredTitle": "LLM Post-training Researcher",
+  "affiliation": "Harbin Institute of Technology, Shenzhen",
+  "location": "Shenzhen, China",
+  "researchArea": "LLM Post-training, SFT/RL, On-policy Distillation, Reasoning, Multilingual NLP",
+  "scholarUserId": "SsQM9KcAAAAJ",
+  "githubUsername": "AzureStarz",
+  "homepageUrl": "https://azurezhang.github.io/",
+  "googleScholarUrl": "https://scholar.google.com/citations?user=SsQM9KcAAAAJ&hl=en",
+  "githubUrl": "https://github.com/AzureStarz",
+  "email": "auzre.starzhang@gmail.com",
+  "lastUpdated": "2026-05-12",
+  "metrics": {
+    "citations": 38,
+    "hIndex": 3,
+    "i10Index": 2,
+    "source": "Google Scholar",
+    "asOf": "2026-05-12"
+  },
+  "keywords": [
+    "LLM Post-training",
+    "Supervised Fine-tuning",
+    "Reinforcement Learning",
+    "On-policy Distillation",
+    "LLM Reasoning",
+    "Proactive Dialogue",
+    "Multilingual LLMs"
+  ]
+}

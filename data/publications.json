@@ -1,0 +1,183 @@
+[
+  {
+    "title": "Hearing the Unspoken: Simulator-Induced Asymmetric-View Policy Optimization for Proactive Task-Oriented Dialogue",
+    "authors": "Hongbin Zhang, Ning Gao, Yuqin Dai, Ruiyuan Wu, Jinpeng Wang, Rena Wei Gao, Bingdong Tan, Shuzheng Gao, Chaozheng Wang",
+    "venue": "NeurIPS 2026",
+    "year": 2026,
+    "status": "Under review",
+    "note": "",
+    "citations": null,
+    "firstAuthor": true,
+    "links": [],
+    "titleZh": "倾听未言之意：模拟器诱导的非对称视角策略优化用于主动式任务型对话",
+    "authorsZh": "张鸿斌 等",
+    "venueZh": "NeurIPS 2026",
+    "statusZh": "在投",
+    "noteZh": ""
+  },
+  {
+    "title": "Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning",
+    "authors": "Hongbin Zhang, Kehai Chen, Youcheng Pan, Yiang Xiang, Jinpeng Wang, Min Zhang",
+    "venue": "NeurIPS 2026",
+    "year": 2026,
+    "status": "Under review",
+    "note": "",
+    "citations": null,
+    "firstAuthor": true,
+    "links": [],
+    "titleZh": "因材施教：面向大模型推理的方向自适应自蒸馏",
+    "authorsZh": "张鸿斌 等",
+    "venueZh": "NeurIPS 2026",
+    "statusZh": "在投",
+    "noteZh": ""
+  },
+  {
+    "title": "LinguaLift: An Effective Two-stage Instruction Tuning Framework for Low-resource Language Tasks",
+    "authors": "Hongbin Zhang, K. Chen, X. Bai, Y. Xiang, M. Zhang",
+    "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+    "pages": "1–16",
+    "year": 2026,
+    "status": "Published",
+    "citations": 6,
+    "firstAuthor": true,
+    "links": [
+      {
+        "label": "Scholar",
+        "labelZh": "谷歌学术",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SsQM9KcAAAAJ&citation_for_view=SsQM9KcAAAAJ:NaGl4SEjCO4C"
+      },
+      {
+        "label": "arXiv",
+        "labelZh": "arXiv",
+        "url": "https://arxiv.org/abs/2412.12499"
+      },
+      {
+        "label": "IEEE DOI",
+        "labelZh": "IEEE DOI",
+        "url": "https://doi.org/10.1109/TASLPRO.2026.3671636"
+      }
+    ],
+    "titleZh": "LinguaLift：面向低资源语言任务的两阶段指令微调框架",
+    "authorsZh": "张鸿斌 等",
+    "venueZh": "IEEE Transactions on Audio, Speech and Language Processing",
+    "statusZh": "已发表"
+  },
+  {
+    "title": "Evaluating and Improving Cultural Awareness of Reward Models for LLM Alignment",
+    "authors": "Hongbin Zhang, K. Chen, X. Bai, Y. Xiang, M. Zhang",
+    "venue": "The Fourteenth International Conference on Learning Representations",
+    "year": 2026,
+    "status": "Accepted",
+    "citations": 3,
+    "firstAuthor": true,
+    "links": [
+      {
+        "label": "Scholar",
+        "labelZh": "谷歌学术",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SsQM9KcAAAAJ&citation_for_view=SsQM9KcAAAAJ:lSLTfruPkqcC"
+      },
+      {
+        "label": "arXiv",
+        "labelZh": "arXiv",
+        "url": "https://arxiv.org/abs/2509.21798"
+      },
+      {
+        "label": "OpenReview",
+        "labelZh": "OpenReview",
+        "url": "https://openreview.net/forum?id=WhSzqsMhfZ"
+      }
+    ],
+    "titleZh": "评估并提升大模型对齐中奖励模型的文化意识",
+    "authorsZh": "张鸿斌 等",
+    "venueZh": "ICLR 2026",
+    "statusZh": "已接收"
+  },
+  {
+    "title": "Mitigating Translationese Bias in Multilingual LLM-as-a-Judge via Disentangled Information Bottleneck",
+    "authors": "Hongbin Zhang, K. Chen, X. Bai, Y. Pan, Y. Xiang, J. Wang, M. Zhang",
+    "venue": "The 43rd International Conference on Machine Learning (ICML 2026)",
+    "year": 2026,
+    "status": "Accepted",
+    "citations": 0,
+    "firstAuthor": true,
+    "links": [
+      {
+        "label": "Scholar",
+        "labelZh": "谷歌学术",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SsQM9KcAAAAJ&citation_for_view=SsQM9KcAAAAJ:ldfaerwXgEUC"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.10351",
+        "labelZh": "arXiv"
+      }
+    ],
+    "titleZh": "通过解耦信息瓶颈缓解多语言大模型裁判中的翻译腔偏差",
+    "authorsZh": "张鸿斌 等",
+    "venueZh": "第 43 届国际机器学习大会（ICML 2026）",
+    "statusZh": "已接收",
+    "note": "",
+    "noteZh": ""
+  },
+  {
+    "title": "Exploring Translation Mechanism of Large Language Models",
+    "authors": "Hongbin Zhang, K. Chen, X. Bai, X. Li, Y. Xiang, M. Zhang",
+    "venue": "The Thirty-Ninth Annual Conference on Neural Information Processing Systems",
+    "year": 2025,
+    "status": "Accepted",
+    "citations": 10,
+    "firstAuthor": true,
+    "links": [
+      {
+        "label": "Scholar",
+        "labelZh": "谷歌学术",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SsQM9KcAAAAJ&citation_for_view=SsQM9KcAAAAJ:J_g5lzvAfSwC"
+      },
+      {
+        "label": "arXiv",
+        "labelZh": "arXiv",
+        "url": "https://arxiv.org/abs/2502.11806"
+      },
+      {
+        "label": "OpenReview",
+        "labelZh": "OpenReview",
+        "url": "https://openreview.net/forum?id=3QjESmXftM"
+      }
+    ],
+    "titleZh": "探索大语言模型的翻译机制",
+    "authorsZh": "张鸿斌 等",
+    "venueZh": "NeurIPS 2025",
+    "statusZh": "已接收"
+  },
+  {
+    "title": "Paying More Attention to Source Context: Mitigating Unfaithful Translations from Large Language Model",
+    "authors": "Hongbin Zhang, K. Chen, X. Bai, Y. Xiang, M. Zhang",
+    "venue": "Findings of the Association for Computational Linguistics: ACL 2024",
+    "pages": "13816–13836",
+    "year": 2024,
+    "status": "Published",
+    "citations": 19,
+    "firstAuthor": true,
+    "links": [
+      {
+        "label": "Scholar",
+        "labelZh": "谷歌学术",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SsQM9KcAAAAJ&citation_for_view=SsQM9KcAAAAJ:RGFaLdJalmkC"
+      },
+      {
+        "label": "arXiv",
+        "labelZh": "arXiv",
+        "url": "https://arxiv.org/abs/2406.07036"
+      },
+      {
+        "label": "ACL Anthology",
+        "labelZh": "ACL Anthology",
+        "url": "https://aclanthology.org/2024.findings-acl.821/"
+      }
+    ],
+    "titleZh": "更多关注源语境：缓解大语言模型的不忠实翻译",
+    "authorsZh": "张鸿斌 等",
+    "venueZh": "Findings of ACL 2024",
+    "statusZh": "已发表"
+  }
+]
