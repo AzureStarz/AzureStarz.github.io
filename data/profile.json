@@ -1,16 +1,16 @@
 {
   "name": "Hongbin Zhang",
   "nameZh": "张鸿斌",
-  "preferredTitle": "LLM Post-training Researcher",
+  "preferredTitle": "Agentic RL Researcher",
   "affiliation": "Harbin Institute of Technology, Shenzhen",
   "location": "Shenzhen, China",
-  "researchArea": "LLM Post-training, SFT/RL, On-policy Distillation, Reasoning, Multilingual NLP",
+  "researchArea": "Agentic RL, Multi-Turn Reinforcement Learning, Agentic Policy Optimization, On-policy Distillation, Reward Modeling, LLM Agents",
   "scholarUserId": "SsQM9KcAAAAJ",
   "githubUsername": "AzureStarz",
   "homepageUrl": "https://azurezhang.github.io/",
   "googleScholarUrl": "https://scholar.google.com/citations?user=SsQM9KcAAAAJ&hl=en",
   "githubUrl": "https://github.com/AzureStarz",
-  "email": "auzre.starzhang@gmail.com",
+  "email": "azure.starzhang@gmail.com",
   "lastUpdated": "2026-05-12",
   "metrics": {
     "citations": 38,
@@ -20,12 +20,13 @@
     "asOf": "2026-05-12"
   },
   "keywords": [
-    "LLM Post-training",
-    "Supervised Fine-tuning",
-    "Reinforcement Learning",
+    "Agentic RL",
+    "Multi-Turn Reinforcement Learning",
+    "Agentic Policy Optimization",
+    "Simulator-Induced Training",
     "On-policy Distillation",
-    "LLM Reasoning",
-    "Proactive Dialogue",
-    "Multilingual LLMs"
+    "Multi-Granularity Reward Modeling",
+    "LLM Agents",
+    "LLM-as-a-Judge"
   ]
 }
