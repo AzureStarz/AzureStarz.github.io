@@ -185,7 +185,11 @@
     "year": 2026,
     "status": "Under review",
     "underReview": true,
-    "ratings": [3, 4, 4],
+    "ratings": [
+      3,
+      4,
+      4
+    ],
     "ratingScale": 4,
     "citations": null,
     "firstAuthor": true,
@@ -204,7 +208,9 @@
     "titleZh": "LongPuzzleBench：在长程视觉谜题上评测 GUI 智能体",
     "authorsZh": "张鸿斌 等",
     "venueZh": "投稿至第十五届国际表征学习大会（ICLR 2027）",
-    "statusZh": "审稿中"
+    "statusZh": "审稿中",
+    "ratingTopPercent": 0.7,
+    "ratingPool": 40777
   },
   {
     "title": "Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning",
@@ -214,7 +220,11 @@
     "year": 2026,
     "status": "Under review",
     "underReview": true,
-    "ratings": [2, 3, 4],
+    "ratings": [
+      2,
+      3,
+      4
+    ],
     "ratingScale": 4,
     "citations": 8,
     "firstAuthor": true,
@@ -233,6 +243,35 @@
     "titleZh": "因材施教：面向大模型推理的方向自适应自蒸馏",
     "authorsZh": "张鸿斌 等",
     "venueZh": "投稿至第十五届国际表征学习大会（ICLR 2027）",
-    "statusZh": "审稿中"
+    "statusZh": "审稿中",
+    "ratingTopPercent": 16,
+    "ratingPool": 40777
+  },
+  {
+    "title": "DualAnchor: Preserving Language Priors and Improving Lexical Fidelity in Gloss-Free Sign Language Translation",
+    "authors": "Hongbin Zhang, Junhao Liu, Xuefeng Bai, Youcheng Pan, Yang Xiang, Kehai Chen",
+    "badge": "arXiv 2026",
+    "venue": "arXiv preprint arXiv:2607.27614",
+    "year": 2026,
+    "status": "Preprint",
+    "underReview": true,
+    "citations": null,
+    "firstAuthor": true,
+    "links": [
+      {
+        "label": "arXiv",
+        "labelZh": "arXiv",
+        "url": "https://arxiv.org/abs/2607.27614"
+      },
+      {
+        "label": "Scholar",
+        "labelZh": "谷歌学术",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SsQM9KcAAAAJ&citation_for_view=SsQM9KcAAAAJ:HoB7MX3m0LUC"
+      }
+    ],
+    "titleZh": "DualAnchor：在无词汇注释手语翻译中保持语言先验并提升词汇忠实度",
+    "authorsZh": "张鸿斌 等",
+    "venueZh": "arXiv 预印本 arXiv:2607.27614",
+    "statusZh": "预印本"
   }
 ]

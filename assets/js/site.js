@@ -7,11 +7,16 @@ const labels = {
     if (isChinesePage) return `引用 ${count} 次`;
     return count === 1 ? "1 citation" : `${count} citations`;
   },
-  ratings: (scores, scale) => {
+  ratings: (scores, scale, topPercent, pool) => {
     const avg = (scores.reduce((sum, score) => sum + score, 0) / scores.length).toFixed(2);
     const list = scores.join(" / ");
-    if (isChinesePage) return `审稿评分：${list}（均分 ${avg}，满分 ${scale}）`;
-    return `Reviewer ratings: ${list} (avg. ${avg} on a 1–${scale} scale)`;
+    const hasRank = topPercent !== undefined && pool;
+    if (isChinesePage) {
+      const rank = hasRank ? `，位列 ${pool.toLocaleString("en-US")} 篇有分投稿的前 ${topPercent}%` : "";
+      return `审稿评分：${list}（均分 ${avg}，满分 ${scale}${rank}）`;
+    }
+    const rank = hasRank ? `; top ${topPercent}% of ${pool.toLocaleString("en-US")} rated submissions` : "";
+    return `Reviewer ratings: ${list} (avg. ${avg} on a 1–${scale} scale${rank})`;
   }
 };
 
@@ -67,7 +72,7 @@ function renderPublicationItem(publication) {
     ? `<span class="pub-badge${publication.underReview ? " pub-badge-review" : ""}">${escapeHtml(publication.badge)}</span>`
     : "";
   const ratings = Array.isArray(publication.ratings) && publication.ratings.length
-    ? `<p class="pub-ratings">${escapeHtml(labels.ratings(publication.ratings, publication.ratingScale || 10))}</p>`
+    ? `<p class="pub-ratings">${escapeHtml(labels.ratings(publication.ratings, publication.ratingScale || 10, publication.ratingTopPercent, publication.ratingPool))}</p>`
     : "";
 
   return `
