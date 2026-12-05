@@ -6,6 +6,12 @@ const labels = {
   citation: (count) => {
     if (isChinesePage) return `引用 ${count} 次`;
     return count === 1 ? "1 citation" : `${count} citations`;
+  },
+  ratings: (scores, scale) => {
+    const avg = (scores.reduce((sum, score) => sum + score, 0) / scores.length).toFixed(2);
+    const list = scores.join(" / ");
+    if (isChinesePage) return `审稿评分：${list}（均分 ${avg}，满分 ${scale}）`;
+    return `Reviewer ratings: ${list} (avg. ${avg} on a 1–${scale} scale)`;
   }
 };
 
@@ -44,41 +50,46 @@ function formatAuthors(publication) {
     .join(isChinesePage ? "，" : ", ");
 }
 
-function renderPublications(publications) {
-  const list = $("#publications-list");
-  if (!list) return;
-
-  const sorted = [...publications].sort((a, b) => {
-    const yearDiff = Number(b.year) - Number(a.year);
-    if (yearDiff) return yearDiff;
-    return Number(b.citations || 0) - Number(a.citations || 0);
-  });
-
-  list.innerHTML = sorted
-    .map((publication) => {
-      const links = (publication.links || [])
-        .map((link) => {
-          const label = isChinesePage && link.labelZh ? link.labelZh : link.label;
-          return `<a href="${escapeHtml(link.url)}" target="_blank" rel="noreferrer">${escapeHtml(label)} ↗</a>`;
-        })
-        .join("");
-      const pages = publication.pages ? `${isChinesePage ? "，" : ", "}${escapeHtml(publication.pages)}` : "";
-      const status = localized(publication, "status") ? ` · ${escapeHtml(localized(publication, "status"))}` : "";
-      const note = localized(publication, "note") ? ` · ${escapeHtml(localized(publication, "note"))}` : "";
-      const hasCitations = publication.citations !== null && publication.citations !== undefined && publication.citations !== "";
-      const citationText = hasCitations ? ` · ${labels.citation(Number(publication.citations || 0))}` : "";
-      const linkMarkup = links ? `<div class="pub-links">${links}</div>` : "";
-      const venueSeparator = isChinesePage ? "，" : ", ";
-
-      return `
-        <li class="publication-item">
-          <h3>${escapeHtml(localized(publication, "title"))}</h3>
-          <p>${formatAuthors(publication)}</p>
-          <p class="pub-meta"><em>${escapeHtml(localized(publication, "venue"))}</em>${pages}${venueSeparator}${escapeHtml(publication.year)}${status}${note}${citationText}</p>
-          ${linkMarkup}
-        </li>`;
+function renderPublicationItem(publication) {
+  const links = (publication.links || [])
+    .map((link) => {
+      const label = isChinesePage && link.labelZh ? link.labelZh : link.label;
+      return `<a href="${escapeHtml(link.url)}" target="_blank" rel="noreferrer">${escapeHtml(label)} ↗</a>`;
     })
     .join("");
+  const pages = publication.pages ? `${isChinesePage ? "，" : ", "}${escapeHtml(publication.pages)}` : "";
+  const status = localized(publication, "status") ? ` · ${escapeHtml(localized(publication, "status"))}` : "";
+  const hasCitations = publication.citations !== null && publication.citations !== undefined && publication.citations !== "";
+  const citationText = hasCitations ? ` · ${labels.citation(Number(publication.citations || 0))}` : "";
+  const linkMarkup = links ? `<div class="pub-links">${links}</div>` : "";
+  const venueSeparator = isChinesePage ? "，" : ", ";
+  const badge = publication.badge
+    ? `<span class="pub-badge${publication.underReview ? " pub-badge-review" : ""}">${escapeHtml(publication.badge)}</span>`
+    : "";
+  const ratings = Array.isArray(publication.ratings) && publication.ratings.length
+    ? `<p class="pub-ratings">${escapeHtml(labels.ratings(publication.ratings, publication.ratingScale || 10))}</p>`
+    : "";
+
+  return `
+    <li class="publication-item">
+      <h3>${badge}${escapeHtml(localized(publication, "title"))}</h3>
+      <p>${formatAuthors(publication)}</p>
+      <p class="pub-meta"><em>${escapeHtml(localized(publication, "venue"))}</em>${pages}${venueSeparator}${escapeHtml(publication.year)}${status}${citationText}</p>
+      ${ratings}
+      ${linkMarkup}
+    </li>`;
+}
+
+// Papers render in the order they appear in data/publications.json.
+function renderPublications(publications) {
+  const published = $("#publications-list");
+  const underReview = $("#under-review-list");
+  if (published) {
+    published.innerHTML = publications.filter((p) => !p.underReview).map(renderPublicationItem).join("");
+  }
+  if (underReview) {
+    underReview.innerHTML = publications.filter((p) => p.underReview).map(renderPublicationItem).join("");
+  }
 }
 
 async function loadPublications() {

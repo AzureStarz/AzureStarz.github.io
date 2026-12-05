@@ -1,13 +1,13 @@
 # Hongbin Zhang / 张鸿斌 — Academic Homepage
 
-A clean static GitHub Pages academic homepage for **Hongbin Zhang / 张鸿斌** (`azurezhang.github.io`). The design uses a concise scholar-homepage structure: profile sidebar, short bilingual introduction, research interests, news, publications, and contact.
+A clean static GitHub Pages academic homepage for **Hongbin Zhang / 张鸿斌** (`azurestarz.github.io`). The design uses a concise scholar-homepage structure: profile sidebar, short bilingual introduction, research interests, news, publications, and contact.
 
 ## Live URL
 
-After publishing the repository as `azurezhang.github.io`, the site will be available at:
+The site is served from this repository (`AzureStarz/AzureStarz.github.io`) at:
 
 ```text
-https://azurezhang.github.io/
+https://azurestarz.github.io/
 ```
 
 ## Project structure
@@ -45,45 +45,11 @@ http://localhost:8000/
 
 ## Deploy to GitHub Pages
 
-### Recommended: user-site repository
-
-1. Create a public GitHub repository named exactly:
-
-   ```text
-   azurezhang.github.io
-   ```
-
-2. Push this project to the `main` branch:
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Launch academic homepage
-
-   Constraint: GitHub Pages user site served from azurezhang.github.io
-   Confidence: high
-   Scope-risk: narrow
-   Tested: local static server, JSON validation, link scan
-   Not-tested: production GitHub Pages deployment before push"
-   git branch -M main
-   git remote add origin git@github.com:AzureStarz/azurezhang.github.io.git
-   git push -u origin main
-   ```
-
-3. In GitHub, open **Settings → Pages** and choose one of these deployment modes:
-   - **GitHub Actions**: use the included `.github/workflows/pages.yml` workflow.
-   - **Deploy from a branch**: choose `main` / root if you prefer the simplest static-site mode.
-
-4. Create the first release tag after the homepage is live:
-
-   ```bash
-   git tag -a v1.0.0 -m "Release academic homepage v1.0.0"
-   git push origin v1.0.0
-   ```
+GitHub Pages serves the `main` branch root directly (**Settings → Pages → Deploy from a branch**), so pushing to `main` updates the site. `.github/workflows/pages.yml` is an alternative that only takes effect if the Pages source is switched to **GitHub Actions**.
 
 ## Updating content
 
-- Edit `data/publications.json` to add papers, links, summaries, and citation counts.
+- Edit `data/publications.json` to add papers, links, and citation counts. Papers render in file order; set `"underReview": true` to place a paper under **Under Review**, and `ratings` / `ratingScale` to show reviewer scores. `badge` is the short venue label (e.g. `NeurIPS 2026`).
 - Edit `data/profile.json` to update Scholar metrics, contact email, GitHub link, affiliation, and last-updated date.
 - Replace `assets/img/profile.jpg` if you want a higher-resolution portrait.
 - Refresh the metric note in `index.html` when Google Scholar metrics change.
@@ -98,10 +64,10 @@ https://scholar.google.com/citations?user=SsQM9KcAAAAJ&hl=en
 
 Metric snapshot used by the homepage:
 
-- Citations: 38
-- h-index: 3
-- i10-index: 2
-- Snapshot date: 2026-05-12
+- Citations: 83
+- h-index: 6
+- i10-index: 4
+- Snapshot date: 2026-12-05
 
 ## Design notes
 

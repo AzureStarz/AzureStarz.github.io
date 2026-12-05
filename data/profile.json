@@ -4,20 +4,20 @@
   "preferredTitle": "Agentic RL Researcher",
   "affiliation": "Harbin Institute of Technology, Shenzhen",
   "location": "Shenzhen, China",
-  "researchArea": "Agentic RL, Multi-Turn Reinforcement Learning, Agentic Policy Optimization, On-policy Distillation, Reward Modeling, LLM Agents",
+  "researchArea": "Agentic RL, Multi-Turn Reinforcement Learning, Simulator-Induced Policy Optimization, On-policy Distillation, Long-Horizon Agent Evaluation, Reward Modeling",
   "scholarUserId": "SsQM9KcAAAAJ",
   "githubUsername": "AzureStarz",
-  "homepageUrl": "https://azurezhang.github.io/",
+  "homepageUrl": "https://azurestarz.github.io/",
   "googleScholarUrl": "https://scholar.google.com/citations?user=SsQM9KcAAAAJ&hl=en",
   "githubUrl": "https://github.com/AzureStarz",
   "email": "azure.starzhang@gmail.com",
-  "lastUpdated": "2026-05-12",
+  "lastUpdated": "2026-12-05",
   "metrics": {
-    "citations": 38,
-    "hIndex": 3,
-    "i10Index": 2,
+    "citations": 83,
+    "hIndex": 6,
+    "i10Index": 4,
     "source": "Google Scholar",
-    "asOf": "2026-05-12"
+    "asOf": "2026-12-05"
   },
   "keywords": [
     "Agentic RL",
@@ -26,6 +26,7 @@
     "Simulator-Induced Training",
     "On-policy Distillation",
     "Multi-Granularity Reward Modeling",
+    "Long-Horizon Agent Evaluation",
     "LLM Agents",
     "LLM-as-a-Judge"
   ]
