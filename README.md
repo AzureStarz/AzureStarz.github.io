@@ -49,7 +49,7 @@ GitHub Pages serves the `main` branch root directly (**Settings → Pages → De
 
 ## Updating content
 
-- Edit `data/publications.json` to add papers, links, and citation counts. Papers render in file order; set `"underReview": true` to place a paper under **Under Review**, and `ratings` / `ratingScale` to show reviewer scores. `badge` is the short venue label (e.g. `NeurIPS 2026`).
+- Edit `data/publications.json` to add papers, links, and citation counts. Papers render in file order; set `"underReview": true` to place a paper under **Under Review**, and `ratings` / `ratingScale` to show reviewer scores (`ratingTopPercent` / `ratingPool` add a rank badge). `badge` is the short venue label (e.g. `NeurIPS 2026`).
 - Edit `data/profile.json` to update Scholar metrics, contact email, GitHub link, affiliation, and last-updated date.
 - Replace `assets/img/profile.jpg` if you want a higher-resolution portrait.
 - Refresh the metric note in `index.html` when Google Scholar metrics change.
@@ -77,3 +77,7 @@ Metric snapshot used by the homepage:
 - Minimal white/off-white visual system with restrained academic typography.
 - Simple publication list rendered from JSON.
 - Accessible semantic sections, skip link, and responsive layout.
+
+## Cache busting
+
+GitHub Pages lets browsers cache CSS/JS for 10 minutes. After changing `assets/css/site.css` or `assets/js/site.js`, bump the `?v=` query in `index.html`, `zh.html`, and `404.html`.

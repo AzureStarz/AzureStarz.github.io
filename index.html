@@ -9,7 +9,7 @@
       content="Hongbin Zhang — Ph.D. student at Harbin Institute of Technology, Shenzhen. Research on Agentic RL: multi-turn reinforcement learning, simulator-induced policy optimization, on-policy distillation, long-horizon agent evaluation, and reward modeling for LLM agents."
     />
     <meta name="author" content="Hongbin Zhang" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#f5f6f8" />
     <link rel="canonical" href="https://azurestarz.github.io/" />
     <link rel="alternate" hreflang="zh-Hans" href="https://azurestarz.github.io/zh.html" />
     <link rel="alternate" hreflang="en" href="https://azurestarz.github.io/" />
@@ -17,13 +17,13 @@
     <meta property="og:title" content="Hongbin Zhang" />
     <meta
       property="og:description"
-      content="Academic homepage of Hongbin Zhang: Agentic RL, multi-turn reinforcement learning, agentic policy optimization, on-policy distillation, and reward modeling for LLM agents."
+      content="Academic homepage of Hongbin Zhang: Agentic RL, multi-turn reinforcement learning, on-policy distillation, long-horizon agent evaluation, and reward modeling for LLM agents."
     />
     <meta property="og:url" content="https://azurestarz.github.io/" />
     <meta property="og:image" content="https://azurestarz.github.io/assets/img/profile.jpg" />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/svg+xml" href="assets/img/monogram.svg" />
-    <link rel="stylesheet" href="assets/css/site.css" />
+    <link rel="stylesheet" href="assets/css/site.css?v=20261205" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -32,14 +32,24 @@
       <aside class="sidebar" aria-label="Profile">
         <img class="portrait" src="assets/img/profile.jpg" alt="Portrait of Hongbin Zhang" />
         <h1>Hongbin Zhang</h1>
-        <p class="role">Agentic RL Researcher</p>
-        <p class="affiliation">Harbin Institute of Technology, Shenzhen</p>
+        <p class="name-alt">张鸿斌</p>
+        <p class="role">Ph.D. Student · Agentic RL</p>
+        <p class="affiliation">Harbin Institute of Technology, Shenzhen<br />&amp; Peng Cheng Laboratory</p>
 
-        <div class="links" aria-label="Profile links">
-          <a href="https://scholar.google.com/citations?user=SsQM9KcAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
-          <a href="https://github.com/AzureStarz" target="_blank" rel="noreferrer">GitHub</a>
-          <a id="email-link" href="mailto:azure.starzhang@gmail.com">Email</a>
-        </div>
+        <nav class="links" aria-label="Profile links">
+          <a href="https://scholar.google.com/citations?user=SsQM9KcAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.18 9.5v3.99L12 20l6.18-3.51V12.5L12 16l-6.18-3.5z"/></svg>
+            Google Scholar
+          </a>
+          <a href="https://github.com/AzureStarz" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a href="mailto:azure.starzhang@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            Email
+          </a>
+        </nav>
 
         <dl class="metrics" aria-label="Google Scholar metrics as of December 2026">
           <div>
@@ -66,16 +76,15 @@
       <main id="main" class="content" tabindex="-1">
         <nav class="top-nav" aria-label="Main navigation">
           <a href="#about">About</a>
-          <a href="#research">Research</a>
-          <a href="#education">Education</a>
-          <a href="#experience">Experience</a>
           <a href="#news">News</a>
           <a href="#publications">Publications</a>
-          <a href="#service-awards">Service &amp; Awards</a>
+          <a href="#research">Research</a>
+          <a href="#experience">Experience</a>
+          <a href="#honors">Honors &amp; Talks</a>
           <a href="#contact">Contact</a>
         </nav>
 
-        <section id="about" class="section intro-section">
+        <section id="about" class="section hero">
           <p class="kicker">Agentic RL · Multi-Turn RL · LLM Agents</p>
           <h2>Reinforcement learning for proactive, long-horizon, and trustworthy LLM agents.</h2>
           <p>
@@ -87,82 +96,44 @@
           </p>
           <p>
             My research is on <strong>Agentic RL</strong>: training LLM agents that act proactively over many turns, stay
-            coherent over long horizons, and learn from reliable reward signals. Recent work includes simulator-induced
-            asymmetric-view policy optimization for proactive dialogue agents (<strong>NeurIPS 2026</strong>),
-            direction-adaptive on-policy self-distillation for reasoning, a long-horizon benchmark for GUI agents, and
-            robust reward models and LLM-as-a-Judge (<strong>ICLR 2026</strong>, <strong>ICML 2026</strong>).
+            coherent over long horizons, and learn from reliable reward signals. Recent work covers simulator-induced
+            policy optimization for proactive dialogue agents, on-policy self-distillation for reasoning, long-horizon
+            evaluation of GUI agents, and robust reward models and LLM-as-a-Judge.
           </p>
-        </section>
 
-        <section id="research" class="section">
-          <h2>Research Interests</h2>
-          <ul class="plain-list">
-            <li><strong>Agentic and multi-turn RL:</strong> policy optimization for proactive, goal-driven agents such as task-oriented dialogue, with trajectory- and turn-level credit assignment.</li>
-            <li><strong>Simulator-induced training:</strong> cognitive user simulators that expose hidden user state as a privileged training-time signal.</li>
-            <li><strong>On-policy distillation:</strong> transferring privileged-view behavior into deployable policies, and entropy-aware self-distillation that keeps exploration alive in reasoning.</li>
-            <li><strong>Long-horizon agent evaluation:</strong> testing whether GUI agents stay coherent across long chains of coupled decisions.</li>
-            <li><strong>Reward and evaluation modeling:</strong> multi-granularity rewards, culturally aware reward models, and debiased multilingual LLM-as-a-Judge.</li>
+          <ul class="highlights" aria-label="Highlights">
+            <li>
+              <a class="highlight is-green" href="#publications">
+                <span class="highlight-label">NeurIPS 2026</span>
+                <span class="highlight-value">Accepted</span>
+                <span class="highlight-detail">Hearing the Unspoken: RL for proactive task-oriented dialogue agents</span>
+              </a>
+            </li>
+            <li>
+              <a class="highlight is-gold" href="#under-review">
+                <span class="highlight-label">ICLR 2027 · LongPuzzleBench</span>
+                <span class="highlight-value">Top 0.7%</span>
+                <span class="highlight-detail">Ratings 3 / 4 / 4 (avg. 3.67 / 4) among 40,777 rated submissions</span>
+              </a>
+            </li>
+            <li>
+              <a class="highlight" href="#publications">
+                <span class="highlight-label">First-author papers</span>
+                <span class="highlight-value">6 published</span>
+                <span class="highlight-detail">NeurIPS ×2 · ICLR · ICML · ACL Findings · TASLP</span>
+              </a>
+            </li>
           </ul>
-        </section>
-
-        <section id="education" class="section">
-          <h2>Education</h2>
-          <div class="cv-list">
-            <article class="cv-item">
-              <div>
-                <h3>Harbin Institute of Technology, Shenzhen</h3>
-                <p>Ph.D. candidate in Computer Science and Technology</p>
-                <p>Advisors: <a class="inline-link" href="https://zhangmin-nlp-ai.github.io/" target="_blank" rel="noreferrer">Prof. Min Zhang</a> and <a class="inline-link" href="https://chenkehai.github.io/" target="_blank" rel="noreferrer">Prof. Kehai Chen</a>. Research areas: Agentic RL, LLM post-training, multi-turn reinforcement learning, and reward modeling.</p>
-              </div>
-              <time>2023.9–2027.6</time>
-            </article>
-            <article class="cv-item">
-              <div>
-                <h3>Sichuan University</h3>
-                <p>B.Eng. in Software Engineering</p>
-                <p>Ranked 21/207, top 10%. Received Outstanding Student honors and university scholarships; core course grades above 96.</p>
-              </div>
-              <time>2019.9–2023.6</time>
-            </article>
-          </div>
-        </section>
-
-        <section id="experience" class="section">
-          <h2>Experience</h2>
-          <div class="cv-list">
-            <article class="cv-item">
-              <div>
-                <h3>Meituan Keeta AI</h3>
-                <p>Research Intern (Algorithm Lead), post-training for proactive outbound-dialogue agents</p>
-                <p>Built a cognitive user simulator from 100K+ real outbound calls and multi-granularity rewards for RL post-training; the work was accepted at NeurIPS 2026.</p>
-              </div>
-              <time>2025.11–2026.5</time>
-            </article>
-            <article class="cv-item">
-              <div>
-                <h3>Pengcheng·NaoHai Model Optimization</h3>
-                <p>Core student contributor, multilingual continual pre-training and post-training data for the PengCheng NaoHai LLM</p>
-              </div>
-              <time>2024.5–2025.1</time>
-            </article>
-            <article class="cv-item">
-              <div>
-                <h3>Peng Cheng Laboratory Major Research Subtask</h3>
-                <p>Algorithm lead, low-resource multilingual LLM translation</p>
-              </div>
-              <time>2023.9–2024.5</time>
-            </article>
-          </div>
         </section>
 
         <section id="news" class="section">
           <h2>News</h2>
-          <ul class="news-list">
-            <li><time datetime="2026">2026</time> <span><em>Hearing the Unspoken</em> (SI-AVPO for proactive task-oriented dialogue) is accepted at <strong>NeurIPS 2026</strong> as a poster.</span></li>
-            <li><time datetime="2026">2026</time> <span><em>LongPuzzleBench</em> and <em>DASD</em> are under review at <strong>ICLR 2027</strong>; reviewer ratings are listed below.</span></li>
-            <li><time datetime="2026">2026</time> <span>Work on translationese bias in multilingual LLM-as-a-Judge is published at <strong>ICML 2026</strong>.</span></li>
-            <li><time datetime="2026">2026</time> <span>Work on cultural awareness of reward models is published at <strong>ICLR 2026</strong>.</span></li>
-            <li><time datetime="2026">2026</time> <span>LinguaLIFT is published in <strong>IEEE/ACM TASLP</strong>.</span></li>
+          <ul class="timeline">
+            <li><time datetime="2026-11">2026.11</time> <span>Gave a talk at <strong>CCMT 2026</strong>, the 22nd China Conference on Machine Translation and Multilingual Technology (Kunming).</span></li>
+            <li><time datetime="2026">2026</time> <span>Selected for the <strong>CAST Young Talent Cultivation Program for Ph.D. Students</strong> (China Association for Science and Technology).</span></li>
+            <li><time datetime="2026">2026</time> <span><em>Hearing the Unspoken</em> is accepted at <strong>NeurIPS 2026</strong> (poster).</span></li>
+            <li><time datetime="2026">2026</time> <span><em>LongPuzzleBench</em> (top 0.7% by initial ratings) and <em>DASD</em> are under review at <strong>ICLR 2027</strong>.</span></li>
+            <li><time datetime="2026">2026</time> <span>Papers published at <strong>ICML 2026</strong> (multilingual LLM-as-a-Judge), <strong>ICLR 2026</strong> (culturally aware reward models), and <strong>IEEE/ACM TASLP</strong> (LinguaLIFT).</span></li>
             <li><time datetime="2025">2025</time> <span>Work on the translation mechanism of LLMs is published at <strong>NeurIPS 2025</strong>.</span></li>
           </ul>
         </section>
@@ -172,27 +143,87 @@
             <h2>Publications</h2>
             <a href="https://scholar.google.com/citations?user=SsQM9KcAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar ↗</a>
           </div>
-          <p class="pub-subnote">All listed papers are first-authored.</p>
+          <p class="sub-note">All papers below are first-authored.</p>
           <ol id="publications-list" class="publication-list" aria-live="polite"></ol>
-          <h3 class="pub-subheading">Under Review &amp; Preprints</h3>
-          <p class="pub-subnote">Ratings are ICLR 2027 reviewer scores as of December 2026 (before the rebuttal period ends); ranks are by average score among all rated submissions.</p>
+
+          <h3 id="under-review" class="sub-heading">Under Review &amp; Preprints</h3>
+          <p class="sub-note">ICLR 2027 reviewer ratings as of December 2026, before the rebuttal period ends; ranks are by average score among all rated submissions.</p>
           <ol id="under-review-list" class="publication-list" aria-live="polite"></ol>
         </section>
 
-        <section id="service-awards" class="section">
-          <h2>Service &amp; Awards</h2>
-          <div class="two-column-section">
+        <section id="research" class="section">
+          <h2>Research Interests</h2>
+          <ul class="interest-grid">
+            <li><strong>Agentic and multi-turn RL</strong>Policy optimization for proactive, goal-driven agents such as task-oriented dialogue, with trajectory- and turn-level credit assignment.</li>
+            <li><strong>Simulator-induced training</strong>Cognitive user simulators that expose hidden user state as a privileged training-time signal.</li>
+            <li><strong>On-policy distillation</strong>Transferring privileged-view behavior into deployable policies; entropy-aware self-distillation that keeps exploration alive in reasoning.</li>
+            <li><strong>Long-horizon agent evaluation</strong>Testing whether GUI agents stay coherent across long chains of coupled decisions.</li>
+            <li><strong>Reward and evaluation modeling</strong>Multi-granularity rewards, culturally aware reward models, and debiased multilingual LLM-as-a-Judge.</li>
+          </ul>
+        </section>
+
+        <section id="experience" class="section">
+          <h2>Education &amp; Experience</h2>
+          <ul class="timeline cv">
+            <li>
+              <time>2025.11–2026.05</time>
+              <div>
+                <h3>Meituan Keeta AI — Research Intern (Algorithm Lead)</h3>
+                <p>Post-training for proactive outbound-dialogue agents. Built a cognitive user simulator from 100K+ real calls and multi-granularity rewards for RL post-training; the work was accepted at NeurIPS 2026.</p>
+              </div>
+            </li>
+            <li>
+              <time>2024.05–2025.01</time>
+              <div>
+                <h3>Peng Cheng Laboratory — PengCheng NaoHai LLM</h3>
+                <p>Core student contributor: multilingual continual pre-training and post-training data (+10% overall).</p>
+              </div>
+            </li>
+            <li>
+              <time>2023.09–2024.05</time>
+              <div>
+                <h3>Peng Cheng Laboratory — Major Research Subtask</h3>
+                <p>Algorithm lead: low-resource multilingual LLM translation (+20% BLEU across 5 languages).</p>
+              </div>
+            </li>
+            <li>
+              <time>2023.09–2027.06</time>
+              <div>
+                <h3>Harbin Institute of Technology, Shenzhen — Ph.D., Computer Science</h3>
+                <p>Direct-entry Ph.D.; advised by Prof. Min Zhang and Prof. Kehai Chen; jointly trained with Peng Cheng Laboratory.</p>
+              </div>
+            </li>
+            <li>
+              <time>2019.09–2023.06</time>
+              <div>
+                <h3>Sichuan University — B.Eng., Software Engineering</h3>
+                <p>GPA 3.77/4.00, ranked 21/207 (top 10%); Outstanding Student and university scholarships.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section id="honors" class="section">
+          <h2>Honors, Talks &amp; Service</h2>
+          <div class="two-col">
             <div>
-              <h3>Academic Service</h3>
-              <p>Reviewer for ICLR, ICML, NeurIPS, and ACL Rolling Review (ACL, EMNLP).</p>
+              <h3 class="sub-heading" style="margin-top: 0">Honors</h3>
+              <ul class="honor-list">
+                <li class="is-featured"><time>2026</time><span><strong>CAST Young Talent Cultivation Program for Ph.D. Students</strong><small>China Association for Science and Technology</small></span></li>
+                <li class="is-featured"><time>2026.03</time><span><strong>Talent Development Scholarship</strong><small>Peng Cheng Laboratory · 18 recipients</small></span></li>
+                <li><time>2024–26</time><span><strong>Best Research Award</strong><small>Doctoral Forum, Shenzhen Loop Area Institute · 3 awardees</small></span></li>
+                <li><time>2025.09</time><span>Annual assessment: <strong>Excellent (top 5%)</strong><small>Peng Cheng Laboratory joint-training Ph.D.</small></span></li>
+                <li><time>2024.09</time><span>Annual assessment: <strong>Good (top 20%)</strong><small>Peng Cheng Laboratory joint-training Ph.D.</small></span></li>
+              </ul>
             </div>
             <div>
-              <h3>Awards</h3>
-              <ul class="plain-list compact-list">
-                <li>Peng Cheng Laboratory <strong>Talent Development Scholarship</strong> (18 recipients), March 2026</li>
-                <li><strong>Best Research Award</strong> (3 awardees), Doctoral Forum of Shenzhen Loop Area Institute</li>
-                <li>Peng Cheng Laboratory joint-training Ph.D. annual assessment: <strong>Excellent, top 5%</strong>, September 2025</li>
-                <li>Peng Cheng Laboratory joint-training Ph.D. annual assessment: <strong>Good, top 20%</strong>, September 2024</li>
+              <h3 class="sub-heading" style="margin-top: 0">Talks</h3>
+              <ul class="honor-list">
+                <li><time>2026.11</time><span><strong>Speaker, CCMT 2026</strong><small>22nd China Conference on Machine Translation and Multilingual Technology · Chinese Information Processing Society of China · Kunming</small></span></li>
+              </ul>
+              <h3 class="sub-heading">Service</h3>
+              <ul class="honor-list">
+                <li><time>Reviewer</time><span>ICLR, ICML, NeurIPS, ACL Rolling Review (ACL, EMNLP)</span></li>
               </ul>
             </div>
           </div>
@@ -200,19 +231,18 @@
 
         <section id="contact" class="section">
           <h2>Contact</h2>
-          <p>
-            I am happy to talk about Agentic RL, multi-turn reinforcement learning, simulator-induced agent training,
-            on-policy distillation, agent evaluation, and reward modeling.
-          </p>
-          <p class="contact-line">Email: <a href="mailto:azure.starzhang@gmail.com">azure.starzhang@gmail.com</a></p>
+          <div class="contact-card">
+            <p>Happy to talk about Agentic RL, multi-turn RL, simulator-induced agent training, on-policy distillation, agent evaluation, and reward modeling.</p>
+            <a class="button" href="mailto:azure.starzhang@gmail.com">azure.starzhang@gmail.com</a>
+          </div>
         </section>
 
         <footer class="footer">
-          <p>© <span id="year"></span> Hongbin Zhang.</p>
+          <p>© <span id="year"></span> Hongbin Zhang · Last updated December 2026</p>
         </footer>
       </main>
     </div>
 
-    <script src="assets/js/site.js" defer></script>
+    <script src="assets/js/site.js?v=20261205" defer></script>
   </body>
 </html>
