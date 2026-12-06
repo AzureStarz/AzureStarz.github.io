@@ -358,10 +358,12 @@ strong {
 
 .highlights > li {
   display: flex;
+  min-width: 0;
 }
 
 .highlight {
   flex: 1;
+  min-width: 0;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -396,6 +398,7 @@ a.highlight:hover {
   font-size: 1.75rem;
   font-weight: 700;
   line-height: 1.15;
+  overflow-wrap: break-word;
 }
 
 .highlight-detail {
@@ -521,9 +524,9 @@ a.highlight:hover {
 
 .timeline > li::before {
   position: absolute;
-  top: 0.62rem;
-  bottom: -0.3rem;
-  left: 6.15rem;
+  top: calc(0.45rem + 5.5px);
+  bottom: calc(-0.45rem - 5.5px);
+  left: calc(6.6rem - 0.5px);
   width: 1px;
   content: "";
   background: var(--line);
@@ -545,16 +548,17 @@ a.highlight:hover {
 .timeline > li > div,
 .timeline > li > span {
   position: relative;
-  padding-left: 1.1rem;
+  padding-left: 1.25rem;
 }
 
 .timeline > li > div::before,
 .timeline > li > span::before {
   position: absolute;
-  top: 0.5rem;
-  left: -0.29rem;
-  width: 9px;
-  height: 9px;
+  z-index: 1;
+  top: 0.45rem;
+  left: -5.5px;
+  width: 11px;
+  height: 11px;
   border: 2px solid var(--accent);
   border-radius: 50%;
   content: "";
@@ -579,7 +583,7 @@ a.highlight:hover {
 }
 
 .timeline.cv > li::before {
-  left: 8.15rem;
+  left: calc(8.6rem - 0.5px);
 }
 
 .two-col {
