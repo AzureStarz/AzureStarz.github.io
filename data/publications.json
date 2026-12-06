@@ -203,6 +203,11 @@
         "label": "arXiv",
         "labelZh": "arXiv",
         "url": "https://arxiv.org/abs/2609.34769"
+      },
+      {
+        "label": "Code",
+        "labelZh": "代码",
+        "url": "https://github.com/AzureStarz/LongPuzzleBench"
       }
     ],
     "titleZh": "LongPuzzleBench：在长程视觉谜题上评测 GUI 智能体",
