@@ -17,7 +17,6 @@ https://azurestarz.github.io/
 ├── index.html                 # Main homepage
 ├── 404.html                   # Friendly GitHub Pages 404 page
 ├── .nojekyll                  # Disable Jekyll processing for raw static assets
-├── .github/workflows/pages.yml# Optional GitHub Actions Pages deployment
 ├── assets/
 │   ├── css/site.css           # Clean academic visual system and responsive layout
 │   ├── js/site.js             # Publication rendering, email injection, footer year
@@ -45,7 +44,7 @@ http://localhost:8000/
 
 ## Deploy to GitHub Pages
 
-GitHub Pages serves the `main` branch root directly (**Settings → Pages → Deploy from a branch**), so pushing to `main` updates the site. `.github/workflows/pages.yml` is an alternative that only takes effect if the Pages source is switched to **GitHub Actions**.
+GitHub Pages serves the `main` branch root directly (**Settings → Pages → Deploy from a branch**), so pushing to `main` updates the site.
 
 ## Updating content
 
