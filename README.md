@@ -48,7 +48,7 @@ GitHub Pages serves the `main` branch root directly (**Settings → Pages → De
 
 ## Updating content
 
-- Edit `data/publications.json` to add papers, links, and citation counts. Papers render in file order; set `"underReview": true` to place a paper under **Under Review**, and `ratings` / `ratingScale` to show reviewer scores (`ratingTopPercent` / `ratingPool` add a rank badge). `badge` is the short venue label (e.g. `NeurIPS 2026`).
+- Edit `data/publications.json` to add papers, links, and citation counts. Papers render in file order; set `"underReview": true` to place a paper under **Under Review**, and `ratings` / `ratingScale` to show reviewer scores (`ratingTopPercent` / `ratingPool` add a rank badge). `badge` is the short venue label (e.g. `NeurIPS 2025`).
 - Edit `data/profile.json` to update Scholar metrics, contact email, GitHub link, affiliation, and last-updated date.
 - Replace `assets/img/profile.jpg` if you want a higher-resolution portrait.
 - Refresh the metric note in `index.html` when Google Scholar metrics change.

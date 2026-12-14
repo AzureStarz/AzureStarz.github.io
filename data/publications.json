@@ -1,31 +1,5 @@
 [
   {
-    "title": "Hearing the Unspoken: Simulator-Induced Asymmetric-View Policy Optimization for Proactive Task-Oriented Dialogue",
-    "authors": "Hongbin Zhang, Ning Gao, Yuqin Dai, Ruiyuan Wu, Jinpeng Wang, Rena Wei Gao, Bingdong Tan, Shuzheng Gao, Chaozheng Wang",
-    "badge": "NeurIPS 2026",
-    "venue": "The Fortieth Annual Conference on Neural Information Processing Systems",
-    "year": 2026,
-    "status": "Accepted (Poster)",
-    "citations": null,
-    "firstAuthor": true,
-    "links": [
-      {
-        "label": "OpenReview",
-        "labelZh": "OpenReview",
-        "url": "https://openreview.net/forum?id=MsVDpPS4yS"
-      },
-      {
-        "label": "NeurIPS",
-        "labelZh": "NeurIPS",
-        "url": "https://neurips.cc/virtual/2026/poster/153222"
-      }
-    ],
-    "titleZh": "倾听未言之意：模拟器诱导的非对称视角策略优化用于主动式任务型对话",
-    "authorsZh": "张鸿斌 等",
-    "venueZh": "第四十届神经信息处理系统大会（NeurIPS 2026）",
-    "statusZh": "已接收（Poster）"
-  },
-  {
     "title": "Mitigating Translationese Bias in Multilingual LLM-as-a-Judge via Disentangled Information Bottleneck",
     "authors": "Hongbin Zhang, K. Chen, X. Bai, Y. Pan, Y. Xiang, J. Wang, M. Zhang",
     "badge": "ICML 2026",
@@ -176,46 +150,6 @@
     "authorsZh": "张鸿斌 等",
     "venueZh": "Findings of ACL 2024",
     "statusZh": "已发表"
-  },
-  {
-    "title": "LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles",
-    "authors": "Hongbin Zhang, Haochuan Lu, Zongjie Li, Genjian Li, Ari Yu Zhang, Chaozheng Wang",
-    "badge": "ICLR 2027",
-    "venue": "Submitted to The Fifteenth International Conference on Learning Representations",
-    "year": 2026,
-    "status": "Under review",
-    "underReview": true,
-    "ratings": [
-      3,
-      4,
-      4
-    ],
-    "ratingScale": 4,
-    "citations": null,
-    "firstAuthor": true,
-    "links": [
-      {
-        "label": "OpenReview",
-        "labelZh": "OpenReview",
-        "url": "https://openreview.net/forum?id=V83SUr7fnZ"
-      },
-      {
-        "label": "arXiv",
-        "labelZh": "arXiv",
-        "url": "https://arxiv.org/abs/2609.34769"
-      },
-      {
-        "label": "Code",
-        "labelZh": "代码",
-        "url": "https://github.com/AzureStarz/LongPuzzleBench"
-      }
-    ],
-    "titleZh": "LongPuzzleBench：在长程视觉谜题上评测 GUI 智能体",
-    "authorsZh": "张鸿斌 等",
-    "venueZh": "投稿至第十五届国际表征学习大会（ICLR 2027）",
-    "statusZh": "审稿中",
-    "ratingTopPercent": 0.7,
-    "ratingPool": 40777
   },
   {
     "title": "Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning",
